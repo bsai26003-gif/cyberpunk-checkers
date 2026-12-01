@@ -47,6 +47,5 @@ int main() {
     initboard();
     printboard();
 
-cout<<"ok";
     return 0;
     }
